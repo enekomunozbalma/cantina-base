@@ -1,0 +1,18 @@
+{
+  "name": "cantina-base",
+  "version": "1.0.0",
+  "description": "Página estática. El bocadillo vale 350 céntimos y la página le aplica un 10 % de IVA con la función `conIva` de `src/precio.js`.",
+  "homepage": "https://github.com/enekomunozbalma/cantina-base#readme",
+  "bugs": {
+    "url": "https://github.com/enekomunozbalma/cantina-base/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enekomunozbalma/cantina-base.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
