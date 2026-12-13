@@ -1,0 +1,20 @@
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  color: #222;
+}
+
+header {
+  background: #1f4e79;
+  color: white;
+  padding: 1rem;
+}
+
+main {
+  padding: 1rem;
+}
+
+footer {
+  background: #eeeeee;
+  padding: 1rem;
+}
