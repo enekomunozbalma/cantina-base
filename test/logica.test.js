@@ -2,7 +2,7 @@
 
 import assert from "node:assert/strict"; 
 import test from "node:test"; 
-import { conIVa } from "../src/precio.js";
+import { conIva } from "../src/precio.js";
 test("aplica el 21 por ciento", () => {
     assert.equal(conIva(10000, 21), 12100);
 }); 
