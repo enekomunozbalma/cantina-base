@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: "20"
       - name: Pruebas unitarias
-      - run: npm test
+        run: npm test
       - name: Instalar el validador
         run: npm install --global html-validate
       - name: Validar el HTML
