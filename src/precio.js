@@ -5,3 +5,9 @@ export function conIva(centimos, tipo) {
   }
   return Math.round(centimos * (100 + tipo) / 100);
 }
+export function sumar(num1, num2) {
+  if (isNaN(num1) || isNaN(num2)) {
+    throw new Error("Uno de los datos no es un número");
+  }
+  return num1 + num2;
+}
