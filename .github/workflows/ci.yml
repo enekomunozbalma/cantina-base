@@ -16,3 +16,17 @@ jobs:
         run: npm install --global html-validate
       - name: Validar el HTML
         run: html-validate "**/*.html"
+      - name: Instalar dependencias
+        run: npm install 
+      - name: Pruebas unitarias
+        run: npm test
+      - name: Instalar el navegador
+        run: npx playwright install --with-deps chromium
+      - name: humo y captura 
+        run: npm run test:e2e
+      - name: Subir capturas
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: 
+          name: capturas
+          path: test-results/
