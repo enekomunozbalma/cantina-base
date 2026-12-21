@@ -20,5 +20,8 @@
   "bugs": {
     "url": "https://github.com/enekomunozbalma/cantina-base/issues"
   },
-  "homepage": "https://github.com/enekomunozbalma/cantina-base#readme"
+  "homepage": "https://github.com/enekomunozbalma/cantina-base#readme",
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
 }
