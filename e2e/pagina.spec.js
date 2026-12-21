@@ -6,5 +6,5 @@ test ("el titulo es el de la pagina", async ({ page }) => {
 
 test("el encabezado no cambia", async ({ page }) => {
     await page.goto("/"); 
-    await expect(page.locator("heder")).toHaveScreenshot("header.png"); 
+    await expect(page.locator("header")).toHaveScreenshot("header.png"); 
 }); 
